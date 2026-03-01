@@ -10,4 +10,12 @@
         <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.10"/>
     </ItemGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\Implementations\Binance.Exchange\Binance.Exchange.csproj" />
+      <ProjectReference Include="..\Implementations\ByBit.Exchange\ByBit.Exchange.csproj" />
+      <ProjectReference Include="..\Implementations\Core\Core.csproj" />
+      <ProjectReference Include="..\Implementations\Dal\Dal.csproj" />
+      <ProjectReference Include="..\Implementations\OKX.Exchange\OKX.Exchange.csproj" />
+    </ItemGroup>
+
 </Project>
