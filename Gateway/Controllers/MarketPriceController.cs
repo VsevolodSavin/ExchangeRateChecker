@@ -8,7 +8,7 @@ namespace Gateway.Controllers;
 public class MarketPriceController : ControllerBase
 {
     [HttpGet]
-    public IActionResult GetCurrentPrice([FromQuery] PriceDto request)
+    public IActionResult GetCurrentPrice([FromQuery] GetPriceQueryOperationModel request)
     {
         return Ok($"Вы запросили цену для {request.PairName} на бирже {request.ExchangeName}");
     }
